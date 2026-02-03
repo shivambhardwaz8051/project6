@@ -73,7 +73,7 @@ export default class App extends Component {
         </div>
 
         <div className="footer">
-          Copyright © 2026. All rights reserved.
+          Copyright © 2026. All rights reserved. - Shivam Kumar. CSE
         </div>
 
         {/* POPUP */}
