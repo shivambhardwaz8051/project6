@@ -1,0 +1,148 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* MAIN APP */
+.app {
+  min-height: 100vh;
+  background: #e9f1ff; /* light blue background */
+  padding-bottom: 20px;
+}
+
+/* HEADER */
+.header {
+  background: linear-gradient(90deg, #1e3c72, #2a5298);
+  color: #fff;
+  text-align: center;
+  padding: 18px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+/* TABLE */
+table {
+  width: 90%;
+  margin: 25px auto;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* TABLE HEADER */
+th {
+  background: #2a5298;
+  color: #ffffff;
+  padding: 12px;
+  font-size: 15px;
+}
+
+/* TABLE DATA */
+td {
+  padding: 12px;
+  color: #222;
+  font-size: 14px;
+  border-bottom: 1px solid #ccc;
+}
+
+/* ROW HOVER */
+tr:hover {
+  background: #dbe8ff;
+  cursor: pointer;
+}
+
+/* FOOTER */
+.footer {
+  background: #1e3c72;
+  color: #ffffff;
+  text-align: center;
+  padding: 12px;
+  font-size: 14px;
+  margin-top: 20px;
+}
+
+/* OVERLAY */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+/* POPUP */
+.popup {
+  width: 420px;
+  background: #fefefe;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  animation: pop 0.3s ease;
+}
+
+/* POPUP HEADER */
+.popupHeader {
+  background: #2a5298;
+  padding: 10px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.popupHeader button {
+  background: #ff4d4d;
+  border: none;
+  color: white;
+  font-size: 14px;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.popupHeader button:hover {
+  background: #d63031;
+}
+
+/* POPUP BODY */
+.popupSection {
+  padding: 15px;
+}
+
+.popupSection p {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #111;
+}
+
+.popupSection span:first-child {
+  font-weight: bold;
+  color: #2a5298;
+}
+
+/* POPUP FOOTER */
+.popupFooter {
+  height: 8px;
+  background: #dbe8ff;
+}
+
+/* ANIMATION */
+@keyframes pop {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
